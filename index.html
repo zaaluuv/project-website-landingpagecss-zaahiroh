@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoCafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<style>
+    .font-fre {
+        font-family: "Fredoka", sans-serif
+    }
+</style>
+<body class="font-fre">
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-[#641B2E] border-b border-[#BE5B50]">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between h-14">
+                <a href="#" class="flex items-center text-[#BE5B50] text-xl uppercase tracking-wider font-bold">cocafe</a>
+
+                <div class="flex items-center justify-center flex-1">
+                    <div class="flex flex-row items-center">
+                        <a href="#home" class="px-3 py-2 text-sm text-[#FBDB93] hover:text-[#f39e60] font-semibold">Home</a>
+                        <a href="#aboutUs" class="px-3 py-2 text-sm text-[#FBDB93] hover:text-[#f39e60] font-semibold">About Us</a>
+                        <a href="#facility" class="px-3 py-2 text-sm text-[#FBDB93] hover:text-[#f39e60] font-semibold">Facility</a>
+                        <a href="#menu" class="px-3 py-2 text-sm text-[#FBDB93] hover:text-[#f39e60] font-semibold">Menu</a>
+                        <a href="#contact" class="px-3 py-2 text-sm text-[#FBDB93] hover:text-[#f39e60] font-semibold">Contact</a>
+                    </div>
+                </div>
+
+                <button class="bg-[#8A2D3B] hover:bg-[#FBDB93] rounded-xl px-4 py-2 font-bold text-[#FBDB93] hover:text-[#8A2D3B]">Order</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section  id="home" class="max-w-1080 container px-4 py-35 flex flex-row items-center gap-10 bg-[#BE5B50]">
+        <div class="px-20 space-y-5">
+            <h1 class="lg-text-6xl text-[#641B2E] text-4xl font-bold text-heading-text leading-tight">
+                Welcome to CoCafe <br>Madame & Monsieur
+            </h1>
+            <p class="text-[#FBDB93] text-lg leading-relaxed max-w-xl">
+                A Cafe with vintage theme, ready to serve you with many food & drinks that we have, and we'll make you relax here.
+            </p>
+            <a href="#aboutUs" class="bg-[#FBDB93] border border-[#8A2D3B] text-[#8A2D3B] px-8 py-3 rounded-lg hover:bg-[#8A2D3B] hover:text-[#FBDB93] text-lg font-medium">Start</a>
+        </div>
+
+        <div>
+            <img src="media/cafe.jpeg" alt="" class="h-100 w-120 rounded-2xl border-[10px] border-[#8A2D3B]">
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="aboutUs" class="max-w-1080 container px-25 py-35 flex flex-row items-center gap-10 bg-[#FBDB93]">
+        <div>
+            <img src="media/cafein.jpeg" alt="" class="h-100 w-120 rounded-2xl border-[10px] border-[#8A2D3B]">
+        </div>
+
+        <div class="px-10 text-center space-y-5">
+            <h1 class="text-4xl font-bold text-[#BE5B50] leading-tight">About Us</h1>
+            <p class="text-[#8A2D3B] text-lg max-w-xl ml-auto">
+                Step into a world where time slows down and charm lingers in every corner. At CoCafe, we've created a cozy escape inspired by vintage aesthetics where warm lighting, antique decor, and soft melodies invite you to unwind. Whether you're sipping on freshly brewed coffee, enjoying homemade pastries, or simply looking for a quiet moment, our space is designed to make you feel at ease. We believe in the beauty of simplicity, genuine connections, and the joy of slowing down. Welcome to your new favorite place to relax.
+            </p>
+
+            <a href="#facility" class="bg-[#8A2D3B] text-[#FBDB93] hover:text-[#FBDB93] hover:bg-[#BE5B50] px-8 py-3 rounded-lg font-medium ml-auto">See More</a>
+        </div>
+    </section>
+
+    <!-- FACILITY -->
+    <section id="facility" class="py-30 bg-[#641B2E]">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold text-[#BE5B50] mb-10">FACILITY</h3>
+            <div class="flex flex-row gap-15 justify-center">
+                <!-- grid 1 -->
+                <div class="bg-[#FBDB93] p-6 rounded-lg shadow-xl shadow-[#BE5B50] w-full text-[#641B2E]">
+                    <img src="media/place.jpeg" alt="" class="w-35 h-35 rounded-2xl border-[4px] border-[#BE5B50] mb-4 mx-auto">
+                    <h3 class="font-bold mb-2">Place</h3>
+                    <p class="text-sm">
+                        A place to eat/hang out with complete facilities, including Wi-Fi, comfortable chairs and sofas, baby chairs, beautiful decorations, protected power outlets for safety, air conditioning, many photo spots, TV, prayer room, clean toilets, spacious parking area, 3 floors available, 1st floor for mixed/open seating, 2nd floor for women only, 3rd floor for those who want a quiet and peaceful atmosphere.
+                    </p>
+                </div>
+
+                <div class="bg-[#FBDB93] p-6 rounded-lg shadow-xl shadow-[#BE5B50] w-full text-[#641B2E]">
+                    <img src="media/Barista Staff Uniform.jpeg" alt="" class="w-35 h-35 rounded-2xl border-[4px] border-[#BE5B50] mb-4 mx-auto">
+                    <h3 class="font-bold mb-2">Service</h3>
+                    <p class="text-sm">
+                        A spacious cafe with a wide variety of menu items, suitable for group work and other events. A large selection of books is available on the third floor. The staff are friendly and always maintain order and cleanliness. Food is served quickly, and takeaway and delivery orders are accepted. We are ready to serve you to the best of our ability, whether you choose to dine in, take away, or order delivery.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="py-10 bg-[#BE5B50] text-[#FBDB93]">
+        <div class="max-w-8xl mx-auto px-4">
+            <h2 class="text-2xl text-center bg-[#8A2D3B] rounded-2xl tracking-[20px] font-bold mb-6 uppercase">Menu</h2>
+            <div class="grid grid-cols-5 gap-6 justify-center">
+                <!-- Card -->
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Best Chocolate Chip Cookies Recipe.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Chocolate Cookies</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Best Matcha Bubble Tea.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Matcha Bubble Tea</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Blue Mocktail_ Beautiful, Easy, and Refreshing - Mocktail_net.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Blue Mocktail</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/cappucino.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Cappuccino/p>
+                </div>
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Cheddar Bay Biscuit Pizza Crust.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Cheddar Pizza Crust</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Cheesy BBQ Chicken Pizza.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Cheesy BBQ Chicken Pizza</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Chocolate Pudding_ Rich, Creamy, and Simply Irresistible.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Chocolate Pudding</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Classic Homemade Lasagna Recipe.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Lasagna</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Classic Tiramisu Recipe - Effortlessly Elegant Dessert.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Tiramisu/p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Coconut Butterfly Pea Flower Boba Tea - Sprinkle Bakes.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Coconut Pea Flower Boba Tea</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/croissantt.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Croissant</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Delightful Japanese Fruit Sando_ A Sweet and Colorful Sandwich Experience.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Fruit Sando</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Egg Sando.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Egg Sando</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/espresso.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Espresso</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Homemade Berry Custard Pastry Recipe with Flaky Puff Pastry.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Berry Custard Pastry</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Hot Chocolate.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Hot Chocolate</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Matcha Souffle.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Matcha Souffle</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Smoothie Bowls - Das schnelle 5 Zutaten Prinzip (+ 5 Rezeptideen).jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Smoothie Bowls</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Strawberry Milk Tea.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Strawberry Milk Tea</p>
+                </div>
+
+                <div class="bg-[#641B2E] border-[4px] border-[#8A2D3B] rounded-lg p-4 shadow transition duration-300 ease-in-out hover:[#641B2E] hover:opacity-80 flex flex-col justify-between h-full">
+                    <img src="media/Lattte.jpeg" alt="" class="mx-auto mb-4 w-20 h-auto rounded-xl border-[4px] border-[#FBDB93]">
+                    <p class="text-center font-medium">Coffee Latte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-[#641B2E] py-8">
+        <div class="max-w-8xl mx-auto px-50 grid grid-cols-4 gap-6 text-sm text-white">
+            <!-- kontak -->
+            <div>
+                <a href="#" class="flex items-center text-[#BE5B50] text-xl uppercase tracking-wider font-bold mb-8">cocafe</a>
+                <div class="flex items-center space-x-2 mb-1">
+                    <img src="media/ic_outline-home.png" alt="" class="mb-4">Jl. Old Town No.22<br>Vintage City, Francisia
+                </div>
+
+                <div class="flex items-center space-x-2 mb-1">
+                    <img src="media/bytesize_telephone.png" alt="" class="mb-4">+12 345-678-900<br>cocafe@gmail.com
+                </div>
+            </div>
+
+            <!-- Page-->
+            <div>
+                <h4 class="font-semibold mb-8 uppercase text-[#FBDB93]">Page</h4>
+                <ul class="space-y-1">
+                    <li><a href="#home" class="hover:underline">Home</a></li>
+                    <li><a href="#aboutUs" class="hover:underline">About Us</a></li>
+                    <li><a href="#facility" class="hover:underline">Facility</a></li>
+                    <li><a href="#menu" class="hover:underline">Menu</a></li>
+                    <li><a href="#contact" class="hover:underline">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- service -->
+            <div>
+                <h4 class="font-semibold mb-8 uppercase text-[#FBDB93]">Menu & Facility</h4>
+                <ul class="space-y-1">
+                    <li>Salty Food & Snack </li>
+                    <li>Sweet Food & Snack </li>
+                    <li>Iced Drink </li>
+                    <li>Hot Drink </li>
+                    <li>Comfort Place </li>
+                    <li>Wi-Fi </li>
+                    <li>Mushola </li>
+                    <li>Spacious Parking</li>
+                </ul>
+            </div>
+            
+            <!-- data -->
+            <div>
+                <h4 class="font-semibold mb-8 uppercase text-[#FBDB93]">Data From</h4>
+                <ul class="space-y-1">
+                    <li><a href="#" class="hover:underline">FAQ</a></li>
+                    <li><a href="#" class="hover:underline">Study Case</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
